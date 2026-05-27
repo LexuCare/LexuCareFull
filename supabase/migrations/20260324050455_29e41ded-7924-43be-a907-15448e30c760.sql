@@ -1,0 +1,1 @@
+UPDATE public.doctors SET name = 'Dr. Emma Svenson' WHERE id = '4605de26-28dd-4402-a038-e43c0b935060';

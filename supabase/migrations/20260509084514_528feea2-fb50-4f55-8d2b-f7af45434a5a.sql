@@ -1,0 +1,7 @@
+
+ALTER TABLE public.clinics
+  ADD COLUMN IF NOT EXISTS website TEXT,
+  ADD COLUMN IF NOT EXISTS doctors_list JSONB NOT NULL DEFAULT '[]'::jsonb,
+  ADD COLUMN IF NOT EXISTS calendar_provider TEXT,
+  ADD COLUMN IF NOT EXISTS calendar_connected BOOLEAN NOT NULL DEFAULT false,
+  ADD COLUMN IF NOT EXISTS avatar_prompt TEXT;

@@ -1,0 +1,308 @@
+{
+  "common": {
+    "bookDemo": "Réserver une démo",
+    "tryLiveDemo": "Essayer la démo live",
+    "clinicLogin": "Connexion clinique",
+    "backToHome": "Retour à l'accueil",
+    "language": "Langue",
+    "loading": "Chargement…",
+    "signUp": "S'inscrire",
+    "submit": "Envoyer",
+    "continue": "Continuer"
+  },
+  "nav": {
+    "capabilities": "Fonctionnalités",
+    "compare": "Comparer",
+    "roi": "ROI",
+    "engagement": "Engagement",
+    "faq": "FAQ"
+  },
+  "dividers": {
+    "capabilities": "Fonctionnalités",
+    "beforeAfter": "Avant · Après",
+    "todayVs": "Aujourd'hui vs LexuCare",
+    "roi": "ROI",
+    "engagement": "Engagement",
+    "getStarted": "Commencer",
+    "onboard": "Intégrer votre clinique",
+    "questions": "Questions",
+    "contacts": "Contacts",
+    "partners": "Nos partenaires"
+  },
+  "hero": {
+    "badge": "Médecin-Administrateur IA pour cliniques privées",
+    "earlyAccess": "· Accès anticipé — places pilotes Q1",
+    "titleA": "Transformez chaque visiteur du site de votre clinique",
+    "titleB": "en patient soigné.",
+    "subtitle": "Une IA lead-admin avec connaissances médicales : engage chaque visiteur de façon proactive, pose les questions qu'un médecin poserait, prend le rendez-vous et remet au médecin un compte rendu prêt à signer.",
+    "subtitleStrong": "Aucun lead manqué. Aucune charge administrative.",
+    "trust1": "Anamnèse de niveau médical",
+    "trust2": "24 / 7 / 365",
+    "trust3": "Multilingue",
+    "trust4": "UE : RGPD · US : HIPAA"
+  },
+  "services": {
+    "kicker": "Fonctionnalités",
+    "titleA": "Du visiteur du site au",
+    "titleHighlight": "compte rendu signé",
+    "titleB": " — sans lever le petit doigt.",
+    "subtitle": "Un seul système IA qui gère toute la réception de votre clinique : accueil, triage, réservation, transcription et suivi.",
+    "items": {
+      "0": { "title": "Communication proactive sur le site", "desc": "L'avatar IA accueille chaque visiteur, l'interroge sur ses symptômes et transforme le trafic silencieux en conversations médicales." },
+      "1": { "title": "Questions de niveau médical", "desc": "Pose exactement ce que vos médecins demanderaient : antécédents, signes d'alerte, traitements, allergies." },
+      "2": { "title": "Triage & routage intelligents", "desc": "Oriente automatiquement chaque patient vers le bon spécialiste avec le bon niveau d'urgence." },
+      "3": { "title": "Réservation autonome", "desc": "Réserve les créneaux directement dans votre agenda — avec rappels et récupération des no-shows." },
+      "4": { "title": "Compte rendu prêt pour le médecin", "desc": "Remet au médecin un compte rendu pré-visite structuré : il n'a plus qu'à signer, prescrire et soigner." },
+      "5": { "title": "Suivi & rappels", "desc": "Follow-ups post-visite, campagnes de rappel et messages d'adhésion automatisés." },
+      "6": { "title": "Conformité UE & US", "desc": "RGPD + EU AI Act pour l'UE. HIPAA + BAA pour les US. Hébergé dans votre région." },
+      "7": { "title": "Toujours actif, multilingue", "desc": "24 / 7 / 365 dans plusieurs langues — plus aucun appel manqué." }
+    }
+  },
+  "compare": {
+    "kicker": "Aujourd'hui vs avec LexuCare",
+    "titleA": "Même clinique. Mêmes médecins.",
+    "titleHighlight": "Bien plus de revenus.",
+    "headerCapability": "Capacité",
+    "headerToday": "Aujourd'hui",
+    "headerLexu": "Avec LexuCare",
+    "rows": {
+      "0": { "label": "Communication proactive sur le site", "today": "Les visiteurs partent en silence", "lexu": "L'avatar IA accueille & interroge sur les symptômes" },
+      "1": { "label": "Couverture en dehors des heures", "today": "Messagerie ou appel manqué", "lexu": "24 / 7 / 365 dans toutes les langues" },
+      "2": { "label": "Anamnèse de niveau médical", "today": "Formulaire web générique", "lexu": "Pose les questions comme une clinicienne" },
+      "3": { "label": "Triage & routage intelligents", "today": "Manuel par la réception", "lexu": "Automatique vers le bon spécialiste" },
+      "4": { "label": "Compte rendu pré-visite pour le médecin", "today": "Le médecin part de zéro", "lexu": "Compte rendu SOAP prêt à signer" },
+      "5": { "label": "Suivi & rappels", "today": "Oubliés ou ad hoc", "lexu": "Rappels & relances automatiques" }
+    }
+  },
+  "beforeAfter": {
+    "titleA": "Clinique sans LexuCare vs",
+    "titleHighlight": "avec LexuCare",
+    "kicker": "Glissez pour comparer",
+    "subtitle": "Glissez pour voir ce qui change quand l'IA prend en charge l'accueil, les suivis et prépare chaque consultation — pour que les médecins n'aient plus qu'à valider, signer et soigner.",
+    "sizeLabel": "Estimation par taille de clinique",
+    "sizes": {
+      "small": { "label": "Petite clinique", "sub": "2–5 médecins · ~1 000 visites/mois" },
+      "mid": { "label": "Clinique moyenne", "sub": "6–20 médecins · ~10 000 visites/mois" },
+      "large": { "label": "Multi-sites", "sub": "20+ médecins · ~100 000 visites/mois" }
+    },
+    "without": "Sans LexuCare",
+    "with": "Avec LexuCare",
+    "tip": "Astuce : faites glisser la poignée, ou utilisez ← → quand elle est sélectionnée. Les chiffres sont des estimations selon la taille de la clinique ; les résultats réels dépendent de la spécialité, du lieu et du taux de conversion actuel.",
+    "before": {
+      "visitorsLost": "{{pct}} % des visiteurs du site perdus",
+      "visitorsLostSub": "personne ne répond · formulaire abandonné",
+      "adminStaff": "{{n}} agents administratifs au téléphone",
+      "adminStaffSub": "et {{missed}} appels manqués aujourd'hui",
+      "doctorsStuck": "Les médecins coincés dans 6 outils admin",
+      "doctorsStuckSub": "notes, facturation, rappels, EHR…",
+      "manualReminders": "Rappels & suivis manuels",
+      "manualRemindersSub": "{{pct}} % de no-show ce mois-ci",
+      "closed": "Fermé soirs & week-ends",
+      "closedSub": "leads perdus jusqu'à lundi 9h",
+      "lost": "≈ {{amount}} perdus ce mois-ci",
+      "lostSub": "{{label}} · réservations manquées + no-shows",
+      "footer": "Revenu perdu estimé / mois : {{amount}}"
+    },
+    "after": {
+      "answers": "L'IA répond à 100 % des visiteurs",
+      "answersSub": "voix + chat · 24/7 · 4 langues",
+      "conversion": "Conversion {{x}} supérieure",
+      "conversionSub": "visiteur → consultation réservée",
+      "automated": "Rappels & suivis automatisés",
+      "automatedSub": "no-shows réduits à {{pct}} %",
+      "soap": "SOAP pré-rempli + suggestions",
+      "soapSub": "le médecin ouvre un compte rendu déjà rédigé",
+      "review": "Vérifier · signer · prescrire · terminé",
+      "reviewSub": "moy. {{sec}} sec d'admin par patient",
+      "open": "Ouvert 24/7, sans personnel supplémentaire",
+      "openSub": "réception libérée pour les soins en clinique"
+    },
+    "footer": "Revenu récupéré / mois : {{amount}}+",
+    "basedOn": "basé sur {{label}} · {{sub}}"
+  },
+  "roi": {
+    "kicker": "Calculateur de ROI",
+    "titleA": "Combien de revenus votre clinique",
+    "titleHighlight": "laisse-t-elle sur la table",
+    "titleB": " ?",
+    "labels": {
+      "visitors": "Visiteurs du site par jour",
+      "missedRate": "Visiteurs perdus sans interaction",
+      "calls": "Appels entrants par jour",
+      "missedCall": "Taux d'appels manqués",
+      "noShow": "Taux de no-show",
+      "avgTicket": "Valeur moyenne d'un rendez-vous (€)"
+    },
+    "results": {
+      "header": "Revenu additionnel estimé",
+      "perMonth": "par mois · ~{{yearly}} par an",
+      "fromVisitors": "Depuis les visiteurs engagés",
+      "fromCalls": "Depuis les appels manqués récupérés",
+      "adminTime": "Temps admin économisé sur les appels",
+      "noShowDown": "Pertes no-show réduites",
+      "disclaimer": "Estimations basées sur des benchmarks typiques de cliniques privées européennes. L'impact réel dépend de votre mix de spécialités et de votre funnel actuel."
+    }
+  },
+  "doctors": {
+    "kicker": "Engagement",
+    "titleA": "Conçu autour de votre clinique.",
+    "titleHighlight": "Pas un login standardisé.",
+    "subtitle": "Chaque clinique est différente. Nous démarrons chaque engagement par un appel découverte et un plan de déploiement sur mesure.",
+    "items": {
+      "0": { "title": "Adapté à votre clinique", "desc": "Flux d'accueil personnalisés selon vos spécialités, votre ton de marque et vos protocoles." },
+      "1": { "title": "Conformité UE & US", "desc": "RGPD + EU AI Act pour les cliniques UE. HIPAA + BAA pour les cliniques US. Hébergé dans votre région." },
+      "2": { "title": "Prêt pour l'entreprise", "desc": "De la clinique unique aux réseaux multi-sites. Intégrations agenda, EHR et téléphonie." },
+      "3": { "title": "Onboarding white-glove", "desc": "Nous configurons, formons et lançons avec vous en environ 2 semaines." }
+    }
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "titleA": "Questions que les",
+    "titleHighlight": "directeurs de clinique",
+    "titleB": "nous posent.",
+    "more": "D'autres questions ? Écrivez à",
+    "items": {
+      "0": { "q": "Comment LexuCare est-il facturé ?", "a": "La tarification est sur mesure et construite autour de votre clinique — nombre de sites, spécialités, volume patient attendu et intégrations nécessaires (agenda, EHR, paiements, messagerie). La plupart des cliniques se situent entre nos paliers Solo et Multi-Sites, payés en abonnement mensuel forfaitaire sans surprise à l'appel ou à la minute. Lors de l'appel découverte, nous partageons un devis transparent, une projection de ROI basée sur votre volume actuel et un chemin clair vers le seuil de rentabilité — généralement dans les 60 à 90 premiers jours." },
+      "1": { "q": "Où sont hébergées les données patients ?", "a": "La résidence des données suit votre clinique. Les cliniques UE sont hébergées 100 % dans l'Union européenne ; les cliniques US dans des régions américaines sur une infrastructure éligible HIPAA. Tous les environnements sont certifiés ISO 27001 et SOC 2 Type II. Identifiants patients, transcriptions et notes cliniques sont chiffrés en transit (TLS 1.3) et au repos (AES-256). Nous signons un DPA conforme RGPD pour les clients UE et un Business Associate Agreement (BAA) HIPAA pour les clients US, fournissons sur demande la liste complète des sous-traitants, et n'utilisons jamais vos données patients pour entraîner des modèles IA tiers." },
+      "2": { "q": "LexuCare est-il conforme à l'EU AI Act et au HIPAA américain ?", "a": "Oui — les deux. Dans l'UE, la plateforme est conçue selon les exigences de l'EU AI Act pour l'IA en santé : supervision humaine significative, divulgation transparente de l'IA aux patients, traçabilité complète de chaque conversation et garde-fous empêchant l'IA de diagnostiquer, prescrire ou remplacer le jugement clinique. Aux US, LexuCare est conforme HIPAA, signe un BAA avec chaque clinique et s'aligne sur HITECH, SOC 2 Type II et le NIST AI Risk Management Framework. Votre directeur médical conserve à tout moment l'autorité clinique finale, dans toutes les juridictions." },
+      "3": { "q": "Combien de temps prend l'intégration ?", "a": "Un déploiement white-glove typique dure environ 2 semaines de bout en bout. Semaine 1 : découverte, configuration de la voix et de la persona, mapping de vos spécialités et règles de triage, et connexion à votre agenda / EHR. Semaine 2 : formation des équipes, soft-launch supervisé sur une partie des patients entrants et ajustements à partir de vraies conversations. Après le go-live, votre Customer Success dédié continue d'optimiser les flux chaque mois pour faire monter la qualité dans le temps." },
+      "4": { "q": "Va-t-il remplacer mes médecins ou ma réception ?", "a": "Non — et c'est intentionnel. LexuCare est conçu pour augmenter votre équipe, pas la remplacer. L'IA absorbe les 70 % de tâches répétitives (accueil, questions de triage, prise de rendez-vous, rappels, suivis, FAQ basiques) afin que vos médecins passent plus de temps en face-à-face avec les patients et que votre réception se concentre sur les cas à forte empathie où l'humain compte vraiment. La plupart des cliniques rapportent une meilleure satisfaction des équipes dès le premier mois." },
+      "5": { "q": "Quelles langues parle l'IA ?", "a": "Entièrement multilingue dès le départ. L'avatar détecte automatiquement la langue du visiteur et répond nativement dans plus de 30 langues, dont toutes les principales langues de l'UE (français, anglais, allemand, espagnol, italien, polonais, néerlandais, portugais, letton, lituanien, estonien et plus). Pas besoin de maintenir des flux séparés ni de recruter du personnel multilingue — un seul déploiement sert chaque patient dans sa langue maternelle, ce qui améliore drastiquement la conversion pour les patients internationaux et touristes." },
+      "6": { "q": "Peut-il s'intégrer à mon agenda / EHR ?", "a": "Oui. Nous nous intégrons nativement aux principaux systèmes d'agenda et d'EHR européens — Google Calendar, Microsoft 365, Doctolib, MEDESK, Helpper et autres — ainsi qu'à Stripe pour les paiements et WhatsApp / SMS pour les confirmations. Si vous utilisez un stack personnalisé ou legacy, notre équipe scope une intégration sur mesure lors de l'appel découverte. Dans la plupart des cas, nous nous connectons via votre API existante ou un endpoint HL7/FHIR sans changer votre workflow actuel." },
+      "7": { "q": "Comment gérez-vous la sécurité clinique et les drapeaux rouges ?", "a": "La sécurité du patient est non négociable. L'IA dépiste en continu les symptômes d'alerte (douleur thoracique, signes d'AVC, hémorragie sévère, idéation suicidaire, urgences pédiatriques, etc.). Tout drapeau rouge déclenche une escalade immédiate : le patient est invité à consulter en urgence, votre médecin de garde est notifié en temps réel et le cas est mis en avant en haut du compte rendu pré-visite. L'IA ne diagnostique jamais, ne prescrit jamais et ne remplace jamais le jugement clinique — elle recueille des informations structurées et oriente intelligemment, avec un humain toujours dans la boucle pour tout sujet clinique." }
+    }
+  },
+  "cta": {
+    "titleA": "Réservez votre",
+    "titleHighlight": "démo LexuCare",
+    "subtitle": "Choisissez un horaire qui vous convient. Nous mapperons votre parcours patient et vous montrerons exactement ce que LexuCare récupère pour votre clinique.",
+    "orEmail": "Ou écrivez-nous directement :"
+  },
+  "clinicSignup": {
+    "badge": "Onboarding",
+    "titleA": "Intégrez votre",
+    "titleHighlight": "clinique",
+    "subtitle": "Démarrez en quelques minutes. Renseignez vos coordonnées et nous configurons votre espace clinique.",
+    "clinicName": "Nom de la clinique *",
+    "clinicNamePh": "Nom de la clinique",
+    "email": "E-mail *",
+    "emailPh": "nom@clinique.fr",
+    "phone": "Téléphone *",
+    "phonePh": "Numéro de téléphone",
+    "consent": "En envoyant ce formulaire, vous acceptez d'être contacté à propos de LexuCare. Nous ne partageons jamais vos données.",
+    "missingTitle": "Champs requis manquants",
+    "missingDesc": "Veuillez renseigner le nom de la clinique, l'e-mail et le téléphone."
+  },
+  "partners": {
+    "kicker": "Nos partenaires",
+    "title": "La confiance d'institutions de premier plan",
+    "subtitle": "Nous collaborons avec des cliniques, des institutions financières et des universités reconnues dans les pays baltes."
+  },
+  "contacts": {
+    "kicker": "Contacts",
+    "title": "Contactez-nous",
+    "subtitle": "Rendez-nous visite à notre siège ou écrivez-nous — nous répondons en général sous un jour ouvré.",
+    "headquarters": "Siège",
+    "email": "E-mail",
+    "phone": "Téléphone"
+  },
+  "footer": {
+    "tagline": "Le médecin-administrateur IA pour cliniques privées. Accueil proactif, triage, réservation, transcription et suivi — tout en un.",
+    "product": "Produit",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "links": {
+      "capabilities": "Fonctionnalités",
+      "howItWorks": "Comment ça marche",
+      "roi": "ROI",
+      "faq": "FAQ",
+      "careers": "Carrières",
+      "liveDemo": "Démo live",
+      "privacy": "Politique de confidentialité",
+      "cookies": "Politique cookies",
+      "terms": "Conditions d'utilisation"
+    },
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "hq": "Siège",
+    "rights": "Tous droits réservés.",
+    "compliance": "UE : RGPD + EU AI Act · US : HIPAA + BAA · Hébergé dans votre région"
+  },
+  "payment": {
+    "verifying": "Vérification du paiement",
+    "verifyingSub": "Veuillez patienter pendant que nous confirmons votre paiement…",
+    "confirmed": "Rendez-vous confirmé !",
+    "patient": "Patient :",
+    "doctor": "Médecin :",
+    "specialty": "Spécialité :",
+    "confirmationSent": "Un e-mail de confirmation a été envoyé à {{email}}"
+  },
+  "auth": {
+    "tagline": "Votre santé, notre priorité",
+    "login": "Connexion",
+    "signup": "Inscription",
+    "welcomeBack": "Bon retour",
+    "welcomeBackSub": "Connectez-vous pour accéder à vos consultations",
+    "createAccount": "Créer un compte",
+    "createAccountSub": "Commencez votre parcours santé aujourd'hui",
+    "fullName": "Nom complet",
+    "fullNamePh": "Jean Dupont",
+    "email": "E-mail",
+    "emailPh": "votre@email.fr",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "signingIn": "Connexion…",
+    "create": "Créer le compte",
+    "creating": "Création du compte…",
+    "back": "← Retour à l'accueil",
+    "loading": "Chargement…",
+    "errors": {
+      "invalidEmail": "Veuillez saisir une adresse e-mail valide",
+      "shortPassword": "Le mot de passe doit contenir au moins 6 caractères",
+      "shortName": "Le nom doit contenir au moins 2 caractères",
+      "invalidCreds": "E-mail ou mot de passe invalide. Veuillez réessayer.",
+      "alreadyRegistered": "Cet e-mail est déjà enregistré. Veuillez vous connecter."
+    },
+    "success": {
+      "welcome": "Bon retour !",
+      "created": "Compte créé avec succès !"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Oups ! Page introuvable",
+    "back": "Retour à l'accueil"
+  },
+  "legal": {
+    "badge": "Document légal",
+    "noticeTitle": "Version faisant foi",
+    "noticeBody": "Pour des raisons d'exactitude juridique, ce document est fourni dans sa version anglaise faisant foi."
+  },
+  "careers": {
+    "badge": "Carrières chez LexuCare",
+    "title": "Rejoignez notre équipe",
+    "subtitle": "Aidez-nous à révolutionner la santé en rendant des soins médicaux de qualité accessibles à tous, partout."
+  },
+  "howItWorks": {
+    "kicker": "Comment ça marche",
+    "titleA": "Trois étapes",
+    "titleB": "de la visite du site au compte rendu signé.",
+    "steps": {
+      "0": { "title": "Le visiteur arrive", "desc": "Un patient arrive sur le site de votre clinique. L'avatar IA l'accueille proactivement dans sa langue." },
+      "1": { "title": "Accueil par l'IA", "desc": "Elle pose des questions de niveau médical, triage l'urgence, oriente vers le bon spécialiste et réserve le créneau." },
+      "2": { "title": "Le médecin signe", "desc": "Votre médecin ouvre un compte rendu pré-visite prêt, voit le patient, signe la consultation et finalise les soins — terminé." }
+    }
+  },
+  "testimonials": {
+    "kicker": "Ce que votre clinique peut attendre",
+    "titleA": "Conçu pour les cliniques qui",
+    "titleHighlight": "ne veulent pas augmenter leurs effectifs",
+    "items": {
+      "0": { "title": "Chaque visiteur du site servi", "desc": "L'IA proactive accueille chaque visiteur, l'interroge sur ses symptômes et convertit le trafic silencieux en réservations." },
+      "1": { "title": "Heures d'admin récupérées", "desc": "Libérez votre réception et vos cliniciens des tâches répétitives d'accueil et de planification." },
+      "2": { "title": "Notes SOAP prêtes pour le médecin", "desc": "Chaque visite est transcrite et structurée en compte rendu que votre médecin peut signer en quelques secondes." },
+      "3": { "title": "Suivis automatisés", "desc": "Rappels, recall et nudges d'adhésion en pilote automatique — en plusieurs langues." },
+      "4": { "title": "Conforme UE & US par défaut", "desc": "RGPD + EU AI Act pour les cliniques UE. HIPAA + BAA pour les cliniques US. Données hébergées dans votre région." }
+    }
+  }
+}

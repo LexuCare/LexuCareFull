@@ -1,0 +1,308 @@
+{
+  "common": {
+    "bookDemo": "Demo buchen",
+    "tryLiveDemo": "Live-Demo testen",
+    "clinicLogin": "Klinik-Login",
+    "backToHome": "Zur Startseite",
+    "language": "Sprache",
+    "loading": "Lädt…",
+    "signUp": "Registrieren",
+    "submit": "Absenden",
+    "continue": "Weiter"
+  },
+  "nav": {
+    "capabilities": "Funktionen",
+    "compare": "Vergleich",
+    "roi": "ROI",
+    "engagement": "Zusammenarbeit",
+    "faq": "FAQ"
+  },
+  "dividers": {
+    "capabilities": "Funktionen",
+    "beforeAfter": "Vorher · Nachher",
+    "todayVs": "Heute vs. LexuCare",
+    "roi": "ROI",
+    "engagement": "Zusammenarbeit",
+    "getStarted": "Loslegen",
+    "onboard": "Klinik anbinden",
+    "questions": "Fragen",
+    "contacts": "Kontakt",
+    "partners": "Unsere Partner"
+  },
+  "hero": {
+    "badge": "KI-Doctor-Administrator für Privatkliniken",
+    "earlyAccess": "· Early Access — Pilotplätze Q1",
+    "titleA": "Aus jedem Klinik-Website-Besucher",
+    "titleB": "wird ein behandelter Patient.",
+    "subtitle": "Eine KI-Lead-Admin mit medizinischem Wissen: spricht jeden Besucher proaktiv an, stellt die Fragen eines Arztes, bucht den Termin und übergibt dem Arzt einen unterschriftsreifen Bericht.",
+    "subtitleStrong": "Keine verlorenen Leads. Kein Verwaltungsaufwand.",
+    "trust1": "Anamnese auf Arztniveau",
+    "trust2": "24 / 7 / 365",
+    "trust3": "Mehrsprachig",
+    "trust4": "EU: DSGVO · US: HIPAA"
+  },
+  "services": {
+    "kicker": "Funktionen",
+    "titleA": "Vom Website-Besucher zum",
+    "titleHighlight": "unterschriebenen Bericht",
+    "titleB": " — ohne einen Finger zu rühren.",
+    "subtitle": "Ein KI-System, das Ihre gesamte Klinik-Rezeption übernimmt: Aufnahme, Triage, Buchung, Transkription und Nachsorge.",
+    "items": {
+      "0": { "title": "Proaktive Kommunikation auf der Website", "desc": "Der KI-Avatar begrüßt jeden Besucher, fragt nach Symptomen und macht aus stillem Traffic medizinische Gespräche." },
+      "1": { "title": "Fragen auf Arztniveau", "desc": "Stellt genau die Fragen Ihrer Ärzte: Anamnese, Warnsignale, Medikamente, Allergien." },
+      "2": { "title": "Smarte Triage & Routing", "desc": "Leitet jeden Patienten automatisch an den richtigen Facharzt mit der richtigen Dringlichkeit weiter." },
+      "3": { "title": "Autonome Buchung", "desc": "Bucht Termine direkt in Ihren Kalender — inklusive Erinnerungen und No-Show-Recovery." },
+      "4": { "title": "Arztgerechter Bericht", "desc": "Übergibt dem Arzt einen strukturierten Vorbericht — er muss nur noch unterschreiben, verschreiben und behandeln." },
+      "5": { "title": "Nachsorge & Recall", "desc": "Automatisierte Follow-ups, Recall-Kampagnen und Adhärenz-Erinnerungen." },
+      "6": { "title": "EU- & US-Compliance", "desc": "DSGVO + EU AI Act für EU. HIPAA + BAA für US. Hosting in Ihrer Region." },
+      "7": { "title": "Immer erreichbar, mehrsprachig", "desc": "24 / 7 / 365 in mehreren Sprachen — kein verpasster Anruf, nie." }
+    }
+  },
+  "compare": {
+    "kicker": "Heute vs. mit LexuCare",
+    "titleA": "Gleiche Klinik. Gleiche Ärzte.",
+    "titleHighlight": "Deutlich mehr Umsatz.",
+    "headerCapability": "Funktion",
+    "headerToday": "Heute",
+    "headerLexu": "Mit LexuCare",
+    "rows": {
+      "0": { "label": "Proaktive Kommunikation auf der Website", "today": "Besucher gehen still wieder", "lexu": "KI-Avatar begrüßt & fragt Symptome ab" },
+      "1": { "label": "Erreichbarkeit außerhalb der Sprechzeiten", "today": "Voicemail oder verpasster Anruf", "lexu": "24 / 7 / 365 in jeder Sprache" },
+      "2": { "label": "Anamnese auf Arztniveau", "today": "Generisches Web-Formular", "lexu": "Fragt wie eine Klinikerin" },
+      "3": { "label": "Triage & smartes Routing", "today": "Manuell durch die Rezeption", "lexu": "Automatisch zur richtigen Fachkraft" },
+      "4": { "label": "Vorbericht für den Arzt", "today": "Arzt fängt bei Null an", "lexu": "Unterschriftsreifer SOAP-Bericht" },
+      "5": { "label": "Follow-up & Recall", "today": "Vergessen oder ad hoc", "lexu": "Automatische Erinnerungen & Recalls" }
+    }
+  },
+  "beforeAfter": {
+    "titleA": "Klinik ohne LexuCare vs.",
+    "titleHighlight": "mit LexuCare",
+    "kicker": "Schieber zum Vergleichen",
+    "subtitle": "Verschieben Sie den Regler und sehen Sie, was sich ändert, wenn die KI Aufnahme, Nachsorge und die Vorbereitung jeder Konsultation übernimmt — sodass Ärzte nur noch prüfen, unterschreiben und behandeln.",
+    "sizeLabel": "Schätzung nach Klinikgröße",
+    "sizes": {
+      "small": { "label": "Kleine Klinik", "sub": "2–5 Ärzte · ~1.000 Besuche/Mo." },
+      "mid": { "label": "Mittelgroße Klinik", "sub": "6–20 Ärzte · ~10.000 Besuche/Mo." },
+      "large": { "label": "Multi-Site", "sub": "20+ Ärzte · ~100.000 Besuche/Mo." }
+    },
+    "without": "Ohne LexuCare",
+    "with": "Mit LexuCare",
+    "tip": "Tipp: Ziehen Sie den Griff oder nutzen Sie ← → wenn er fokussiert ist. Werte sind Schätzungen je nach Klinikgröße; tatsächliche Ergebnisse hängen von Fachgebiet, Standort und aktueller Conversion ab.",
+    "before": {
+      "visitorsLost": "{{pct}} % der Website-Besucher verloren",
+      "visitorsLostSub": "niemand antwortet · Formular abgebrochen",
+      "adminStaff": "{{n}} Verwaltungskräfte am Telefon",
+      "adminStaffSub": "trotzdem {{missed}} verpasste Anrufe heute",
+      "doctorsStuck": "Ärzte hängen in 6 Admin-Tools fest",
+      "doctorsStuckSub": "Notizen, Abrechnung, Erinnerungen, EHR…",
+      "manualReminders": "Manuelle Erinnerungen & Follow-ups",
+      "manualRemindersSub": "{{pct}} % No-Show-Quote diesen Monat",
+      "closed": "Geschlossen abends & am Wochenende",
+      "closedSub": "Leads kalten ab bis Montag 9:00",
+      "lost": "≈ {{amount}} entgangen diesen Monat",
+      "lostSub": "{{label}} · verpasste Buchungen + No-Shows",
+      "footer": "Geschätzter Umsatzverlust / Monat: {{amount}}"
+    },
+    "after": {
+      "answers": "KI bedient 100 % der Besucher",
+      "answersSub": "Voice + Chat · 24/7 · 4 Sprachen",
+      "conversion": "{{x}} höhere Conversion",
+      "conversionSub": "Besucher → gebuchte Konsultation",
+      "automated": "Automatisierte Erinnerungen & Follow-ups",
+      "automatedSub": "No-Shows runter auf {{pct}} %",
+      "soap": "Vorausgefüllter SOAP + Vorschläge",
+      "soapSub": "Arzt öffnet Bericht, bereits vorgeschrieben",
+      "review": "Prüfen · unterschreiben · verschreiben · fertig",
+      "reviewSub": "Ø {{sec}} Sek. Admin pro Patient",
+      "open": "Rund um die Uhr offen, ohne extra Personal",
+      "openSub": "Rezeption frei für die Patienten vor Ort",
+      "footer": "Wiedergewonnener Umsatz / Monat: {{amount}}+"
+    },
+    "basedOn": "basierend auf {{label}} · {{sub}}"
+  },
+  "roi": {
+    "kicker": "ROI-Rechner",
+    "titleA": "Wie viel Umsatz lässt Ihre Klinik",
+    "titleHighlight": "auf dem Tisch liegen",
+    "titleB": "?",
+    "labels": {
+      "visitors": "Website-Besucher pro Tag",
+      "missedRate": "Verlorene Besucher ohne Interaktion",
+      "calls": "Eingehende Anrufe pro Tag",
+      "missedCall": "Quote verpasster Anrufe",
+      "noShow": "No-Show-Quote",
+      "avgTicket": "Durchschnittlicher Terminwert (€)"
+    },
+    "results": {
+      "header": "Geschätzter Mehrumsatz",
+      "perMonth": "pro Monat · ~{{yearly}} pro Jahr",
+      "fromVisitors": "Aus aktivierten Website-Besuchern",
+      "fromCalls": "Aus zurückgewonnenen Anrufen",
+      "adminTime": "Eingesparte Verwaltungszeit",
+      "noShowDown": "Weniger No-Show-Verluste",
+      "disclaimer": "Schätzungen basieren auf typischen Benchmarks europäischer Privatkliniken. Die reale Wirkung hängt vom Fachgebietsmix und Ihrem Funnel ab."
+    }
+  },
+  "doctors": {
+    "kicker": "Zusammenarbeit",
+    "titleA": "Maßgeschneidert für Ihre Klinik.",
+    "titleHighlight": "Kein Standard-Login von der Stange.",
+    "subtitle": "Jede Klinik ist anders. Wir starten jede Zusammenarbeit mit einem Discovery-Call und einem maßgeschneiderten Deployment-Plan.",
+    "items": {
+      "0": { "title": "Auf Ihre Klinik zugeschnitten", "desc": "Individuelle Aufnahme-Flows für Ihre Fachgebiete, Markenton und Protokolle." },
+      "1": { "title": "EU- & US-Compliance", "desc": "DSGVO + EU AI Act für EU-Kliniken. HIPAA + BAA für US-Kliniken. Hosting in Ihrer Region." },
+      "2": { "title": "Enterprise-tauglich", "desc": "Von der Einzelklinik bis zum Multi-Site-Netzwerk. Kalender-, EHR- und Telefon-Integrationen." },
+      "3": { "title": "White-Glove-Onboarding", "desc": "Wir konfigurieren, schulen und gehen mit Ihnen in ca. 2 Wochen live." }
+    }
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "titleA": "Fragen, die",
+    "titleHighlight": "Klinikinhaber",
+    "titleB": "uns stellen.",
+    "more": "Weitere Fragen? Schreiben Sie an",
+    "items": {
+      "0": { "q": "Wie ist LexuCare bepreist?", "a": "Die Preise sind individuell und richten sich nach Ihrer Klinik — Anzahl Standorte, Fachgebiete, erwartetes Patientenvolumen und benötigte Integrationen (Kalender, EHR, Zahlung, Messaging). Die meisten Kliniken liegen zwischen unseren Tarifen Solo und Multi-Site, abgerechnet als pauschales Monatsabo ohne Pro-Anruf- oder Pro-Minute-Überraschungen. Im Discovery-Call teilen wir ein transparentes Angebot, eine ROI-Prognose basierend auf Ihrem aktuellen Aufkommen und einen klaren Weg zum Break-even — meist innerhalb der ersten 60–90 Tage." },
+      "1": { "q": "Wo werden Patientendaten gehostet?", "a": "Die Datenhaltung folgt Ihrer Klinik. EU-Kliniken werden zu 100 % in der Europäischen Union gehostet; US-Kliniken in US-Regionen auf HIPAA-fähiger Infrastruktur. Alle Umgebungen sind ISO 27001 und SOC 2 Type II zertifiziert. Patientenidentifikatoren, Transkripte und klinische Notizen werden in der Übertragung (TLS 1.3) und im Ruhezustand (AES-256) verschlüsselt. Wir unterzeichnen einen DSGVO-konformen AVV für EU-Kunden und ein HIPAA Business Associate Agreement (BAA) für US-Kunden, stellen auf Anfrage eine vollständige Sub-Auftragsverarbeiter-Liste bereit und nutzen Ihre Patientendaten niemals zum Training von Drittanbieter-KI-Modellen." },
+      "2": { "q": "Ist LexuCare konform mit dem EU AI Act und US HIPAA?", "a": "Ja — beides. In der EU ist die Plattform an den Anforderungen des EU AI Act für Gesundheits-KI ausgerichtet: sinnvolle menschliche Aufsicht, transparente KI-Offenlegung gegenüber Patienten, vollständige Nachvollziehbarkeit jeder Konversation und Sicherheits-Guardrails, die verhindern, dass die KI diagnostiziert, verschreibt oder klinisches Urteilsvermögen ersetzt. In den USA ist LexuCare HIPAA-konform, schließt mit jeder Klinik ein BAA ab und richtet sich nach HITECH, SOC 2 Type II und dem NIST AI Risk Management Framework. Ihr ärztlicher Direktor behält jederzeit und in jeder Rechtsordnung die letzte klinische Entscheidung." },
+      "3": { "q": "Wie lange dauert die Integration?", "a": "Ein typisches White-Glove-Deployment dauert ca. 2 Wochen End-to-End. Woche 1: Discovery, Voice- und Persona-Konfiguration, Mapping Ihrer Fachgebiete und Triage-Regeln sowie Anbindung Ihres Kalenders / EHR. Woche 2: Mitarbeiterschulung, ein begleiteter Soft-Launch auf einem Teil der eingehenden Patienten und Feinjustierung anhand realer Gespräche. Nach Go-Live optimiert Ihr fester Success Manager die Flows monatlich weiter — Qualität wächst über die Zeit." },
+      "4": { "q": "Ersetzt es meine Ärzte oder die Rezeption?", "a": "Nein — und das ist Absicht. LexuCare ist gebaut, um Ihr Team zu ergänzen, nicht zu ersetzen. Die KI übernimmt die repetitiven 70 % der Arbeit (Aufnahme, Triage-Fragen, Terminbuchung, Erinnerungen, Follow-ups, Standard-FAQs), damit Ihre Ärzte mehr Zeit am Patienten verbringen und Ihre Rezeption sich auf hochsensible Fälle konzentriert, in denen Menschen wirklich zählen. Die meisten Kliniken berichten schon im ersten Monat von höherer Mitarbeiterzufriedenheit, weil Burnout-Treiber wegfallen." },
+      "5": { "q": "Welche Sprachen spricht die KI?", "a": "Vollständig mehrsprachig out of the box. Der Avatar erkennt automatisch die Sprache des Besuchers und antwortet nativ in über 30 Sprachen, einschließlich aller großen EU-Sprachen (Deutsch, Englisch, Französisch, Spanisch, Italienisch, Polnisch, Niederländisch, Portugiesisch, Lettisch, Litauisch, Estnisch und mehr). Sie müssen keine separaten Flows pflegen oder mehrsprachiges Personal einstellen — ein Deployment bedient jeden Patienten in seiner Muttersprache, was die Conversion bei internationalen Patienten und Touristen drastisch verbessert." },
+      "6": { "q": "Lässt es sich mit meinem Kalender / EHR verbinden?", "a": "Ja. Wir integrieren nativ mit den gängigsten EU-Kalender- und EHR-Systemen — Google Calendar, Microsoft 365, Doctolib, MEDESK, Helpper und weitere — sowie Stripe für Zahlungen und WhatsApp / SMS für Bestätigungen. Wenn Sie einen individuellen oder Legacy-Stack nutzen, planen wir im Discovery-Call eine maßgeschneiderte Integration. In den meisten Fällen können wir über Ihre bestehende API oder einen HL7/FHIR-Endpoint anbinden, ohne Ihren aktuellen Workflow zu ändern." },
+      "7": { "q": "Wie geht ihr mit klinischer Sicherheit und Warnsignalen um?", "a": "Patientensicherheit ist nicht verhandelbar. Die KI screent kontinuierlich auf Warnsignale (Brustschmerzen, Schlaganfall-Anzeichen, starke Blutungen, Suizidalität, pädiatrische Notfälle und mehr). Jedes Warnsignal löst eine sofortige Eskalation aus: Der Patient wird zum dringenden Aufsuchen einer Notfallversorgung aufgefordert, Ihr diensthabender Arzt wird in Echtzeit informiert und der Fall steht ganz oben im Vorbericht. Die KI diagnostiziert nie, verschreibt nie und überstimmt nie das klinische Urteil — sie sammelt strukturierte Informationen und routet intelligent, mit einem Menschen jederzeit im Loop bei allem Klinischen." }
+    }
+  },
+  "cta": {
+    "titleA": "Buchen Sie Ihre",
+    "titleHighlight": "LexuCare-Demo",
+    "subtitle": "Wählen Sie eine Zeit, die Ihnen passt. Wir mappen Ihre Patient-Journey und zeigen genau, was LexuCare für Ihre Klinik zurückholt.",
+    "orEmail": "Oder schreiben Sie uns direkt:"
+  },
+  "clinicSignup": {
+    "badge": "Onboarding",
+    "titleA": "Binden Sie Ihre",
+    "titleHighlight": "Klinik an",
+    "subtitle": "In wenigen Minuten startklar. Geben Sie Ihre Daten ein und wir richten Ihren Klinik-Workspace ein.",
+    "clinicName": "Klinikname *",
+    "clinicNamePh": "Name der Klinik",
+    "email": "E-Mail *",
+    "emailPh": "name@klinik.de",
+    "phone": "Telefon *",
+    "phonePh": "Telefonnummer",
+    "consent": "Mit dem Absenden stimmen Sie zu, von LexuCare kontaktiert zu werden. Wir teilen Ihre Daten niemals.",
+    "missingTitle": "Fehlende Pflichtfelder",
+    "missingDesc": "Bitte geben Sie Klinikname, E-Mail und Telefon an."
+  },
+  "partners": {
+    "kicker": "Unsere Partner",
+    "title": "Vertraut von führenden Institutionen",
+    "subtitle": "Wir arbeiten mit angesehenen Kliniken, Finanzinstituten und Universitäten im Baltikum zusammen."
+  },
+  "contacts": {
+    "kicker": "Kontakt",
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Besuchen Sie uns am Hauptsitz oder schreiben Sie uns — wir antworten meist innerhalb eines Werktags.",
+    "headquarters": "Hauptsitz",
+    "email": "E-Mail",
+    "phone": "Telefon"
+  },
+  "footer": {
+    "tagline": "Der KI-Doctor-Administrator für Privatkliniken. Proaktive Aufnahme, Triage, Buchung, Transkription und Nachsorge — alles in einem.",
+    "product": "Produkt",
+    "company": "Unternehmen",
+    "legal": "Rechtliches",
+    "links": {
+      "capabilities": "Funktionen",
+      "howItWorks": "So funktioniert's",
+      "roi": "ROI",
+      "faq": "FAQ",
+      "careers": "Karriere",
+      "liveDemo": "Live-Demo",
+      "privacy": "Datenschutz",
+      "cookies": "Cookie-Richtlinie",
+      "terms": "AGB"
+    },
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "hq": "Hauptsitz",
+    "rights": "Alle Rechte vorbehalten.",
+    "compliance": "EU: DSGVO + EU AI Act · US: HIPAA + BAA · Hosting in Ihrer Region"
+  },
+  "payment": {
+    "verifying": "Zahlung wird geprüft",
+    "verifyingSub": "Bitte warten Sie, während wir Ihre Zahlung bestätigen…",
+    "confirmed": "Termin bestätigt!",
+    "patient": "Patient:",
+    "doctor": "Arzt:",
+    "specialty": "Fachgebiet:",
+    "confirmationSent": "Eine Bestätigungs-E-Mail wurde an {{email}} gesendet"
+  },
+  "auth": {
+    "tagline": "Ihre Gesundheit, unsere Priorität",
+    "login": "Login",
+    "signup": "Registrieren",
+    "welcomeBack": "Willkommen zurück",
+    "welcomeBackSub": "Anmelden, um auf Ihre Konsultationen zuzugreifen",
+    "createAccount": "Konto erstellen",
+    "createAccountSub": "Starten Sie heute Ihre Gesundheitsreise",
+    "fullName": "Vollständiger Name",
+    "fullNamePh": "Max Mustermann",
+    "email": "E-Mail",
+    "emailPh": "ihre@email.de",
+    "password": "Passwort",
+    "signIn": "Anmelden",
+    "signingIn": "Anmeldung läuft…",
+    "create": "Konto erstellen",
+    "creating": "Konto wird erstellt…",
+    "back": "← Zurück zur Startseite",
+    "loading": "Lädt…",
+    "errors": {
+      "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+      "shortPassword": "Das Passwort muss mindestens 6 Zeichen lang sein",
+      "shortName": "Der Name muss mindestens 2 Zeichen lang sein",
+      "invalidCreds": "Ungültige E-Mail oder Passwort. Bitte erneut versuchen.",
+      "alreadyRegistered": "Diese E-Mail ist bereits registriert. Bitte melden Sie sich an."
+    },
+    "success": {
+      "welcome": "Willkommen zurück!",
+      "created": "Konto erfolgreich erstellt!"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Hoppla! Seite nicht gefunden",
+    "back": "Zurück zur Startseite"
+  },
+  "legal": {
+    "badge": "Rechtsdokument",
+    "noticeTitle": "Maßgebliche Fassung",
+    "noticeBody": "Aus Gründen der rechtlichen Genauigkeit wird dieses Dokument in seiner maßgeblichen englischen Fassung bereitgestellt."
+  },
+  "careers": {
+    "badge": "Karriere bei LexuCare",
+    "title": "Werden Sie Teil unseres Teams",
+    "subtitle": "Helfen Sie uns, das Gesundheitswesen zu revolutionieren und qualitativ hochwertige medizinische Versorgung überall zugänglich zu machen."
+  },
+  "howItWorks": {
+    "kicker": "So funktioniert's",
+    "titleA": "Drei Schritte",
+    "titleB": "vom Website-Besuch zum unterschriebenen Bericht.",
+    "steps": {
+      "0": { "title": "Besucher landet", "desc": "Ein Patient landet auf Ihrer Klinik-Website. Der KI-Avatar begrüßt ihn proaktiv in seiner Sprache." },
+      "1": { "title": "KI-Aufnahme", "desc": "Sie stellt Fragen auf Arztniveau, triagiert die Dringlichkeit, leitet zum richtigen Facharzt und bucht den Slot." },
+      "2": { "title": "Arzt unterschreibt", "desc": "Ihr Arzt öffnet einen fertigen Vorbericht, sieht den Patienten, unterschreibt die Konsultation und schließt die Versorgung ab — fertig." }
+    }
+  },
+  "testimonials": {
+    "kicker": "Was Ihre Klinik erwarten kann",
+    "titleA": "Gebaut für Kliniken, die",
+    "titleHighlight": "kein Personal aufstocken wollen",
+    "items": {
+      "0": { "title": "Jeder Website-Besucher bedient", "desc": "Proaktive KI begrüßt jeden Besucher, fragt Symptome ab und macht aus stillem Traffic Buchungen." },
+      "1": { "title": "Stunden Verwaltung zurückgewonnen", "desc": "Befreien Sie Rezeption und Klinik-Team von wiederholter Aufnahme- und Terminarbeit." },
+      "2": { "title": "Arztgerechte SOAP-Notizen", "desc": "Jeder Besuch wird transkribiert und zu einem Bericht strukturiert, den Ihr Arzt in Sekunden unterschreiben kann." },
+      "3": { "title": "Automatische Follow-ups", "desc": "Erinnerungen, Recall und Adhärenz-Hinweise laufen automatisch — in mehreren Sprachen." },
+      "4": { "title": "Standardmäßig EU- & US-konform", "desc": "DSGVO + EU AI Act für EU-Kliniken. HIPAA + BAA für US-Kliniken. Daten in Ihrer Region gehostet." }
+    }
+  }
+}

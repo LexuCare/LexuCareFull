@@ -1,0 +1,66 @@
+project_id = "hbduhqauvowolfaeuwjc"
+
+[functions.realtime-chat]
+verify_jwt = false
+
+[functions.elevenlabs-conversation-token]
+verify_jwt = false
+
+[functions.heygen-token]
+verify_jwt = false
+
+[functions.send-booking-email]
+verify_jwt = false
+
+[functions.create-consultation-payment]
+verify_jwt = false
+
+[functions.verify-payment]
+verify_jwt = false
+
+[functions.elevenlabs-booking-webhook]
+verify_jwt = false
+
+[functions.send-meeting-link-email]
+verify_jwt = false
+
+[functions.ai-health-chat]
+verify_jwt = false
+
+[functions.send-doctor-report]
+verify_jwt = false 
+
+[functions.get-realtime-token]
+verify_jwt = false
+
+[functions.book-appointment]
+verify_jwt = false
+
+[functions.get-clinic-context]
+verify_jwt = false
+
+[functions.admin-booking-trace]
+verify_jwt = false
+
+[functions.send-appointment-reminders]
+enabled = true
+verify_jwt = false
+
+[functions.twilio-webhook]
+enabled = true
+verify_jwt = false
+
+[functions.google-calendar-oauth]
+verify_jwt = false
+
+[functions.google-calendar-list]
+verify_jwt = false
+
+[functions.google-calendar-disconnect]
+verify_jwt = false
+
+[functions.google-calendar-create-event]
+verify_jwt = false
+
+[functions.google-oauth-config]
+verify_jwt = false

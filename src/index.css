@@ -1,0 +1,310 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* LexuCare — Midnight + Electric Cyan B2B SaaS theme */
+
+@layer base {
+  :root {
+    --background: 230 40% 6%;
+    --foreground: 210 40% 98%;
+    --card: 230 35% 9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 230 35% 9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 188 100% 55%;
+    --primary-foreground: 230 50% 6%;
+    --secondary: 230 30% 14%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 230 25% 14%;
+    --muted-foreground: 215 20% 70%;
+    --accent: 188 100% 55%;
+    --accent-foreground: 230 50% 6%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 230 25% 18%;
+    --input: 230 25% 18%;
+    --ring: 188 100% 55%;
+    --radius: 0.875rem;
+    --success: 160 70% 50%;
+    --success-foreground: 230 50% 6%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 230 50% 6%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(188 100% 55%) 0%, hsl(200 95% 60%) 100%);
+    --gradient-hero: radial-gradient(ellipse 80% 50% at 50% 0%, hsl(188 100% 55% / 0.18) 0%, transparent 60%), linear-gradient(180deg, hsl(230 40% 6%) 0%, hsl(230 45% 4%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(230 35% 11%) 0%, hsl(230 35% 8%) 100%);
+    --gradient-mesh: radial-gradient(at 20% 10%, hsl(188 100% 55% / 0.12) 0px, transparent 50%), radial-gradient(at 80% 90%, hsl(200 90% 50% / 0.10) 0px, transparent 50%);
+
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.4);
+    --shadow-md: 0 4px 8px -2px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 12px 30px -8px hsl(0 0% 0% / 0.5);
+    --shadow-xl: 0 30px 60px -15px hsl(0 0% 0% / 0.6);
+    --shadow-glow: 0 0 50px hsl(188 100% 55% / 0.35);
+
+    --sidebar-background: 230 40% 6%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 188 100% 55%;
+    --sidebar-primary-foreground: 230 50% 6%;
+    --sidebar-accent: 230 30% 14%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 230 25% 18%;
+    --sidebar-ring: 188 100% 55%;
+  }
+
+  .dark {
+    --background: 230 40% 6%;
+    --foreground: 210 40% 98%;
+    --card: 230 35% 9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 230 35% 9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 188 100% 55%;
+    --primary-foreground: 230 50% 6%;
+    --secondary: 230 30% 14%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 230 25% 14%;
+    --muted-foreground: 215 20% 70%;
+    --accent: 188 100% 55%;
+    --accent-foreground: 230 50% 6%;
+    --border: 230 25% 18%;
+    --input: 230 25% 18%;
+    --ring: 188 100% 55%;
+  }
+
+  /* Light / Day theme — soft off-white + sky blue */
+  .light {
+    /* Refined corporate-medical palette: deep navy ink + trusted clinical blue */
+    --background: 210 33% 97%;
+    --foreground: 222 45% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 45% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 45% 14%;
+    --primary: 212 80% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 28% 93%;
+    --secondary-foreground: 222 45% 14%;
+    --muted: 214 28% 94%;
+    --muted-foreground: 218 18% 38%;
+    --accent: 212 80% 38%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 65% 47%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 25% 87%;
+    --input: 214 25% 87%;
+    --ring: 212 80% 38%;
+    --success: 158 65% 34%;
+    --success-foreground: 0 0% 100%;
+    --warning: 35 85% 45%;
+    --warning-foreground: 0 0% 100%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(215 80% 32%) 0%, hsl(205 78% 45%) 100%);
+    --gradient-hero: radial-gradient(ellipse 80% 60% at 50% 0%, hsl(200 95% 70% / 0.18) 0%, transparent 65%), radial-gradient(ellipse 60% 45% at 85% 10%, hsl(220 80% 70% / 0.12) 0%, transparent 70%), radial-gradient(ellipse 60% 45% at 15% 10%, hsl(188 95% 70% / 0.12) 0%, transparent 70%), linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(214 30% 97%) 100%);
+    --gradient-mesh: radial-gradient(at 20% 10%, hsl(212 80% 45% / 0.07) 0px, transparent 50%), radial-gradient(at 85% 90%, hsl(220 60% 50% / 0.05) 0px, transparent 55%);
+
+    --shadow-sm: 0 1px 2px 0 hsl(220 40% 20% / 0.05);
+    --shadow-md: 0 4px 12px -2px hsl(220 40% 20% / 0.07);
+    --shadow-lg: 0 16px 40px -12px hsl(220 40% 20% / 0.10);
+    --shadow-xl: 0 30px 60px -18px hsl(220 40% 20% / 0.14);
+    --shadow-glow: 0 0 40px hsl(212 80% 45% / 0.18);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 45% 14%;
+    --sidebar-primary: 212 80% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 214 28% 93%;
+    --sidebar-accent-foreground: 222 45% 14%;
+    --sidebar-border: 214 25% 87%;
+    --sidebar-ring: 188 95% 42%;
+
+    /* Editorial accent — deep crimson for character in light theme */
+    --accent-crimson: 354 70% 38%;
+    --accent-crimson-soft: 354 70% 50%;
+  }
+
+  .light .glass {
+    background: hsl(0 0% 100% / 0.72);
+    backdrop-filter: blur(16px) saturate(150%);
+    -webkit-backdrop-filter: blur(16px) saturate(150%);
+    border: 1px solid hsl(188 95% 45% / 0.18);
+  }
+  .light .text-glow { text-shadow: 0 0 30px hsl(188 95% 50% / 0.25); }
+
+  /* Crimson editorial accents — only render in light theme */
+  .crimson-stripe {
+    display: none;
+    height: 3px;
+    width: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      hsl(var(--accent-crimson)) 18%,
+      hsl(var(--accent-crimson-soft)) 50%,
+      hsl(var(--accent-crimson)) 82%,
+      transparent 100%
+    );
+  }
+  .light .crimson-stripe { display: block; }
+
+  .crimson-divider { display: none; }
+  .light .crimson-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    color: hsl(var(--accent-crimson));
+    font-family: 'Outfit', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+  .light .crimson-divider::before,
+  .light .crimson-divider::after {
+    content: "";
+    flex: 1;
+    max-width: 220px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, hsl(var(--accent-crimson) / 0.55), transparent);
+  }
+  .light .crimson-divider .crimson-dot {
+    width: 6px; height: 6px; border-radius: 999px;
+    background: hsl(var(--accent-crimson));
+    box-shadow: 0 0 0 4px hsl(var(--accent-crimson) / 0.12);
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-image: var(--gradient-mesh);
+    background-attachment: fixed;
+  }
+  h1, h2, h3, h4, h5, h6 { @apply font-display font-semibold tracking-tight; }
+}
+
+@layer components {
+  .text-gradient {
+    background-image: var(--gradient-primary);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  .text-gradient-animated {
+    background: linear-gradient(90deg, hsl(188 100% 55%), hsl(200 95% 70%), hsl(188 100% 55%));
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 4s linear infinite;
+  }
+  .text-glow {
+    text-shadow: 0 0 30px hsl(188 100% 55% / 0.5);
+    color: hsl(var(--foreground));
+  }
+  .glass {
+    background: hsl(230 35% 11% / 0.6);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    border: 1px solid hsl(188 100% 55% / 0.12);
+  }
+  .card-elevated {
+    @apply bg-card rounded-2xl;
+    background: var(--gradient-card);
+    border: 1px solid hsl(230 25% 18%);
+    box-shadow: var(--shadow-lg);
+  }
+  .card-hover {
+    @apply transition-all duration-300 ease-out;
+  }
+  .card-hover:hover {
+    transform: translateY(-4px);
+    border-color: hsl(188 100% 55% / 0.4);
+    box-shadow: 0 20px 40px -10px hsl(188 100% 55% / 0.2);
+  }
+  .btn-lift {
+    @apply transition-all duration-200;
+  }
+  .btn-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px -5px hsl(188 100% 55% / 0.5);
+  }
+  .section-padding { @apply py-20 md:py-28 lg:py-32; }
+  .container-tight { @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8; }
+  .bg-grid {
+    background-image:
+      linear-gradient(hsl(188 100% 55% / 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(188 100% 55% / 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 60% 50% at 50% 30%, black 30%, transparent 80%);
+  }
+  .aurora-blob {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(80px);
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .animate-fade-up { animation: fadeUp 0.6s ease-out forwards; opacity: 0; }
+  .animate-fade-in { animation: fadeIn 0.5s ease-out forwards; opacity: 0; }
+  .animate-scale-in { animation: scaleIn 0.5s ease-out forwards; opacity: 0; }
+  .stagger-1 { animation-delay: 0.1s; }
+  .stagger-2 { animation-delay: 0.2s; }
+  .stagger-3 { animation-delay: 0.3s; }
+  .stagger-4 { animation-delay: 0.4s; }
+  .stagger-5 { animation-delay: 0.5s; }
+}
+
+@layer utilities {
+  .bg-hero-gradient { background: var(--gradient-hero); }
+  .bg-primary-gradient { background: var(--gradient-primary); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+}
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.animate-float { animation: float 4s ease-in-out infinite; }
+@keyframes shimmer { 0% { background-position: 0% center; } 100% { background-position: 200% center; } }
+@keyframes aurora {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -20px) scale(1.1); }
+}
+.animate-aurora { animation: aurora 12s ease-in-out infinite; }
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+@keyframes ripple {
+  0% { transform: scale(0); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 0; }
+}
+.animate-ripple { animation: ripple 0.65s ease-out forwards; }
+
+@keyframes audio-wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+.animate-audio-wave {
+  animation: audio-wave 1s ease-in-out infinite;
+  transform-origin: center;
+}
